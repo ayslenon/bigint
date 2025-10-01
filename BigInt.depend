@@ -1,0 +1,57 @@
+# depslib dependency file v1.0
+1759004758 source:c:\users\aysle\downloads\pa - eloisa\bigint\teste1.cpp
+	<iostream>
+	<limits>
+	"bigint.h"
+	<climits>
+
+1759004678 c:\users\aysle\downloads\pa - eloisa\bigint\bigint.h
+	<iostream>
+	<string>
+	<cmath>
+
+1759004784 source:c:\users\aysle\downloads\pa - eloisa\bigint\teste2.cpp
+	<iostream>
+	"bigint.h"
+
+1759004844 source:c:\users\aysle\downloads\pa - eloisa\bigint\teste3.cpp
+	<iostream>
+	<limits>
+	"bigint.h"
+
+1759004897 source:c:\users\aysle\downloads\pa - eloisa\bigint\teste4.cpp
+	<iostream>
+	"bigint.h"
+
+1759004956 source:c:\users\aysle\downloads\pa - eloisa\bigint\teste5.cpp
+	<iostream>
+	"bigint.h"
+
+1759005066 source:c:\users\aysle\downloads\pa - eloisa\bigint\teste6.cpp
+	<iostream>
+	"bigint.h"
+
+1759005139 source:c:\users\aysle\downloads\pa - eloisa\bigint\teste7.cpp
+	<iostream>
+	"bigint.h"
+
+1758941272 source:c:\users\aysle\downloads\pa - eloisa\bigint\teste8.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+	"bigint.h"
+
+1759004697 source:c:\users\aysle\downloads\pa - eloisa\bigint\bigint.cpp
+	"bigint.h"
+	<cmath>
+	<climits>
+	<string>
+
+1758941272 source:c:\users\aysle\downloads\pa - eloisa\bigint\bigint-main.cpp
+	<iostream>
+	<iomanip>
+	<string>
+	"bigint.h"
+
+1759004669 source:c:\users\aysle\downloads\pa - eloisa\bigint\main.cpp
+
